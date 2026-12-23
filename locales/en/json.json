@@ -1,4 +1,4 @@
-{
+﻿{
   "comparison": {
     "description": "Compare two JSON objects to identify differences in structure and values.",
     "shortDescription": "Find differences between two JSON objects",

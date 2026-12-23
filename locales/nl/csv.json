@@ -1,4 +1,4 @@
-{
+﻿{
   "changeCsvSeparator": {
     "description": "Wijzig het scheidingsteken in CSV-bestanden. Converteer tussen verschillende CSV-formaten, zoals komma's, puntkomma's, tabs of aangepaste scheidingstekens.",
     "shortDescription": "Wijzig het scheidingsteken van CSV-bestanden",

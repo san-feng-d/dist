@@ -1,4 +1,4 @@
-{
+﻿{
   "comparison": {
     "description": "Vergleichen Sie zwei JSON-Objekte, um Unterschiede in Struktur und Werten zu erkennen.",
     "shortDescription": "Unterschiede zwischen zwei JSON-Objekten finden",

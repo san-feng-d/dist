@@ -1,4 +1,4 @@
-{
+﻿{
   "changeSpeed": {
     "description": "Ändern Sie die Wiedergabegeschwindigkeit von Audiodateien. Beschleunigen oder verlangsamen Sie die Wiedergabe, ohne die Tonhöhe zu verändern.",
     "inputTitle": "Audioeingang",

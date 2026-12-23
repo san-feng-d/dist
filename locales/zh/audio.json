@@ -1,4 +1,4 @@
-{
+﻿{
   "changeSpeed": {
     "description": "更改音频文件的播放速度。在保持音调不变的情况下加快或减慢音频速度。",
     "inputTitle": "输入音频",

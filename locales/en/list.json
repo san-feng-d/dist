@@ -1,4 +1,4 @@
-{
+﻿{
   "chunk": {
     "deleteEmptyItems": "Delete Empty Items",
     "deleteEmptyItemsDescription": "Ignore empty items and exclude them from the result.",

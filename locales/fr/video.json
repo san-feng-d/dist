@@ -1,4 +1,4 @@
-{
+﻿{
   "changeSpeed": {
     "description": "Modifiez la vitesse de lecture des fichiers vidéo. Accélérez ou ralentissez les vidéos tout en conservant la synchronisation audio. Prise en charge de divers multiplicateurs de vitesse et formats vidéo courants.",
     "inputTitle": "Entrée vidéo",

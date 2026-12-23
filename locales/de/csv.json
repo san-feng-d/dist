@@ -1,4 +1,4 @@
-{
+﻿{
   "changeCsvSeparator": {
     "description": "Ändern Sie das Trennzeichen in CSV-Dateien. Konvertieren Sie zwischen verschiedenen CSV-Formaten wie Komma, Semikolon, Tabulator oder benutzerdefinierten Trennzeichen.",
     "shortDescription": "CSV-Dateitrennzeichen ändern",

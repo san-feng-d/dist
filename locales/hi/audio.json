@@ -1,4 +1,4 @@
-{
+﻿{
   "changeSpeed": {
     "description": "ऑडियो फ़ाइलों की प्लेबैक गति बदलें।",
     "factorPlaceholder": "कारक (जैसे 0.5, 1.5, 2.0)",

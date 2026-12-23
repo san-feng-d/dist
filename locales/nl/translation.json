@@ -1,4 +1,4 @@
-{
+﻿{
   "audio": {
     "changeSpeed": {
       "description": "Wijzig de afspeelsnelheid van audiobestanden. Versnel of vertraag audio met behoud van toonhoogte.",
@@ -81,7 +81,7 @@
     }
   },
   "hero": {
-    "brand": "Ik8Tools",
+    "brand": "Ik8tools AI",
     "description": "Verhoog je productiviteit met Ik8Tools, de ultieme toolkit om snel aan de slag te gaan! Krijg toegang tot duizenden gebruiksvriendelijke tools voor het bewerken van afbeeldingen, tekst, lijsten en gegevens, allemaal rechtstreeks vanuit je browser.",
     "examples": {
       "calculateNumberSum": "Bereken de getallensom",

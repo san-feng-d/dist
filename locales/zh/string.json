@@ -1,4 +1,4 @@
-{
+﻿{
   "base64": {
     "decode": "Base64解码",
     "description": "使用 Base64 编码对文本进行编码或解码。",

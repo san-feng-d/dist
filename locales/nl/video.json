@@ -1,4 +1,4 @@
-{
+﻿{
   "changeSpeed": {
     "description": "Wijzig de afspeelsnelheid van videobestanden. Versnel of vertraag video's met behoud van audiosynchronisatie. Ondersteunt diverse snelheidsvermenigvuldigers en gangbare videoformaten.",
     "inputTitle": "Invoervideo",

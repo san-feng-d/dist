@@ -1,4 +1,4 @@
-{
+﻿{
   "changeSpeed": {
     "description": "Change the playback speed of audio files. Speed up or slow down audio while maintaining pitch.",
     "inputTitle": "Input Audio",

@@ -1,4 +1,4 @@
-{
+﻿{
   "changeSpeed": {
     "description": "Cambia la velocidad de reproducción de los archivos de audio. Acelera o ralentiza el audio manteniendo el tono.",
     "inputTitle": "Entrada de audio",

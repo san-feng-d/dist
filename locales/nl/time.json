@@ -1,4 +1,4 @@
-{
+﻿{
   "checkLeapYears": {
     "description": "Controleer of een jaar een schrikkeljaar is en ontvang informatie over schrikkeljaren.",
     "exampleDescription": "Een van onze vriendinnen is geboren in een schrikkeljaar, op 29 februari, en daardoor is ze maar eens in de vier jaar jarig. Omdat we ons haar verjaardag nooit echt kunnen herinneren, gebruiken we ons programma om een herinneringslijst te maken voor de komende schrikkeljaren. Om een lijst met haar volgende verjaardagen te maken, laden we een reeks jaren van 2025 tot en met 2040 in de invoer en bekijken we de status van elk jaar. Als het programma aangeeft dat het een schrikkeljaar is, weten we dat we uitgenodigd worden voor een verjaardagsfeestje op 29 februari.",

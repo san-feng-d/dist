@@ -1,4 +1,4 @@
-{
+﻿{
   "changeCsvSeparator": {
     "description": "更改 CSV 文件中的分隔符。在不同的 CSV 格式（例如逗号、分号、制表符或自定义分隔符）之间进行转换。",
     "shortDescription": "更改 CSV 文件分隔符",

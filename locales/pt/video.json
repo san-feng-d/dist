@@ -1,4 +1,4 @@
-{
+﻿{
   "changeSpeed": {
     "description": "Altere a velocidade de reprodução de arquivos de vídeo. Acelere ou desacelere vídeos, mantendo a sincronização do áudio. Suporta vários multiplicadores de velocidade e formatos de vídeo comuns.",
     "inputTitle": "Entrada de vídeo",

@@ -1,4 +1,4 @@
-{
+﻿{
   "changeCsvSeparator": {
     "description": "Cambie el delimitador/separador en archivos CSV. Convierta entre diferentes formatos CSV, como coma, punto y coma, tabulación o separadores personalizados.",
     "shortDescription": "Cambiar el delimitador del archivo CSV",

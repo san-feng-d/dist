@@ -1,4 +1,4 @@
-{
+﻿{
   "changeCsvSeparator": {
     "description": "Modifiez le délimiteur/séparateur dans les fichiers CSV. Convertissez vos fichiers entre différents formats CSV, comme la virgule, le point-virgule, la tabulation ou des séparateurs personnalisés.",
     "shortDescription": "Modifier le délimiteur du fichier CSV",

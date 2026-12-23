@@ -1,4 +1,4 @@
-{
+﻿{
   "changeSpeed": {
     "description": "Altere a velocidade de reprodução dos arquivos de áudio. Acelere ou desacelere o áudio, mantendo o tom.",
     "inputTitle": "Áudio de entrada",

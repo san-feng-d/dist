@@ -1,4 +1,4 @@
-{
+﻿{
   "base64": {
     "decode": "Descodificación Base64",
     "description": "Codificar o decodificar texto utilizando la codificación Base64.",

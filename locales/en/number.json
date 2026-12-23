@@ -1,4 +1,4 @@
-{
+﻿{
   "arithmeticSequence": {
     "commonDifferenceDescription": "Common difference between terms (d)",
     "description": "Generate arithmetic sequences with customizable parameters.",

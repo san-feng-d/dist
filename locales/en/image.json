@@ -1,4 +1,4 @@
-{
+﻿{
   "changeColors": {
     "description": "Change specific colors in an image by selecting a source color and replacing it with a new one.",
     "fromColor": {

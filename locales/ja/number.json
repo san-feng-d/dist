@@ -1,4 +1,4 @@
-{
+﻿{
   "arithmeticSequence": {
     "commonDifferenceDescription": "用語間の共通差異（d）",
     "description": "カスタマイズ可能なパラメータを使用して算術シーケンスを生成します。",

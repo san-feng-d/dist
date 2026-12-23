@@ -1,4 +1,4 @@
-{
+﻿{
   "changeSpeed": {
     "description": "Ändern Sie die Wiedergabegeschwindigkeit von Videodateien. Beschleunigen oder verlangsamen Sie Videos, während die Audiosynchronisation erhalten bleibt. Unterstützt verschiedene Geschwindigkeitsmultiplikatoren und gängige Videoformate.",
     "inputTitle": "Eingangsvideo",

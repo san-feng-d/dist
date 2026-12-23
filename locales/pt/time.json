@@ -1,4 +1,4 @@
-{
+﻿{
   "checkLeapYears": {
     "description": "Verifique se um ano é bissexto e obtenha informações sobre o ano bissexto.",
     "exampleDescription": "Uma de nossas amigas nasceu em um ano bissexto, em 29 de fevereiro, e, como consequência, ela faz aniversário apenas uma vez a cada 4 anos. Como nunca conseguimos lembrar exatamente quando é o aniversário dela, estamos usando nosso programa para criar uma lista de lembretes dos próximos anos bissextos. Para criar uma lista dos próximos aniversários dela, carregamos uma sequência de anos de 2025 a 2040 na entrada e obtemos o status de cada ano. Se o programa disser que é um ano bissexto, sabemos que seremos convidados para uma festa de aniversário no dia 29 de fevereiro.",
