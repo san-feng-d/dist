@@ -1,1 +1,8 @@
-/*    /index.html   200
+/audio/x-wav /audio/wav 301
+/audio/wave /audio/wav 301
+/audio/x-aac /audio/aac 301
+/audio/x-flac /audio/flac 301
+/image/jpeg /image/jpg 301
+/image/pjpeg /image/jpg 301
+/image/x-ms-bmp /image/bmp 301
+/* /404.html 200
